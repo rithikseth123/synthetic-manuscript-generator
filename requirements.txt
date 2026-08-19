@@ -1,0 +1,7 @@
+Pillow>=10.0
+numpy>=1.26
+opencv-python>=4.9
+PyYAML>=6.0
+huggingface_hub>=0.24
+datasets>=2.20
+tqdm>=4.66

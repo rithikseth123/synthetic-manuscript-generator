@@ -1,0 +1,145 @@
+output_dir: output
+
+images_per_script: 100
+
+seed: 42
+
+
+# =========================================================
+# BACKGROUNDS
+# =========================================================
+
+backgrounds:
+  directory: "backgrounds"
+
+
+# =========================================================
+# IMAGE
+# =========================================================
+
+image:
+  width: 1600
+  height: 850
+
+
+# =========================================================
+# MANUSCRIPT LAYOUT
+# =========================================================
+
+layout:
+
+  # Main writing area
+  margin_x: 150
+  top_margin: 130
+  right_margin: 300
+  bottom_margin: 140
+
+  # Line spacing
+  line_spacing: 16
+
+  # Font size variation
+  min_font_size: 32
+  max_font_size: 44
+
+  # Natural handwriting variation
+  line_x_jitter: 4
+  line_y_jitter: 3
+
+  # Word spacing variation
+  word_spacing_min: 4
+  word_spacing_max: 11
+
+  # Marginal / side annotations
+  side_text_probability: 0.25
+  side_text_min_size: 24
+  side_text_max_size: 32
+
+  # Small manuscript markers
+  marker_probability: 0.15
+
+  # Old rectangle highlight disabled
+  highlighted_text_probability: 0.0
+
+
+# =========================================================
+# INK
+# =========================================================
+
+ink:
+
+  # TEMPORARY TEST VALUES
+  #
+  # Keep these while checking that red ink works.
+  # Later we can reduce red_probability for realism.
+
+  red_probability: 1.00
+  red_word_probability: 0.20
+
+  brown_colors:
+    - [45, 31, 24]
+    - [55, 38, 28]
+    - [65, 40, 25]
+    - [75, 48, 30]
+    - [85, 35, 25]
+
+  red_colors:
+    - [125, 45, 30]
+    - [145, 50, 35]
+    - [110, 35, 25]
+
+
+# =========================================================
+# EFFECTS
+# =========================================================
+
+effects:
+
+  # Paper
+  paper_noise: 0.018
+  stain_probability: 0.40
+  fold_probability: 0.25
+
+  # Physical page deformation
+  warp_strength: 0.003
+
+  # Ink
+  ink_bleed: 0.20
+  ink_fade: 0.12
+
+  # Smudging
+  smudge_probability: 0.15
+
+  # Overall page/text rotation
+  text_rotation_degrees: 1.0
+
+
+# =========================================================
+# FONTS
+# =========================================================
+
+fonts:
+
+  devanagari:
+    "fonts/NotoSansDevanagari-Regular.ttf"
+
+  modi:
+    "fonts/NotoSansModi-Regular.ttf"
+
+  sharada:
+    "fonts/NotoSansSharada-Regular.ttf"
+
+
+# =========================================================
+# SOURCE MANUSCRIPTS
+# =========================================================
+
+source_text:
+
+  devanagari:
+    "data/source_texts/devanagari_md.md"
+
+  modi:
+    "data/source_texts/Modi_md.md"
+
+  sharada:
+    "data/source_texts/sharada_md.md"
